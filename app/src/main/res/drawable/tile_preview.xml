@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Circular OLED black background -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M100,100m-100,0a100,100 0,1 1,200 0a100,100 0,1 1,-200 0" />
+    <!-- Top accent bell icon -->
+    <path
+        android:fillColor="#A8C7FA"
+        android:pathData="M100,32c-1.5,0 -2.6,1.1 -2.6,2.6v1c-6.2,1.3 -10.4,6.7 -10.4,13.2v9l-3.4,3.4v2h32.8v-2l-3.4,-3.4v-9c0,-6.5 -4.2,-11.9 -10.4,-13.2v-1c0,-1.5 -1.1,-2.6 -2.6,-2.6z" />
+    <path
+        android:fillColor="#A8C7FA"
+        android:pathData="M100,69c2.4,0 4.3,-1.9 4.3,-4.3h-8.6c0,2.4 1.9,4.3 4.3,4.3z" />
+    <!-- Minus circle -->
+    <path
+        android:fillColor="#1F2933"
+        android:pathData="M42,100m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0" />
+    <path
+        android:fillColor="#E8EAED"
+        android:pathData="M33,98h18v4h-18z" />
+    <!-- Plus circle -->
+    <path
+        android:fillColor="#1F3B57"
+        android:pathData="M158,100m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0" />
+    <path
+        android:fillColor="#A8C7FA"
+        android:pathData="M149,98h18v4h-18zM156,91h4v18h-4z" />
+    <!-- Segmented bar (1/7 active) -->
+    <path android:fillColor="#A8C7FA" android:pathData="M36,134h16v6h-16z" />
+    <path android:fillColor="#283038" android:pathData="M55,134h16v6h-16z" />
+    <path android:fillColor="#283038" android:pathData="M74,134h16v6h-16z" />
+    <path android:fillColor="#283038" android:pathData="M93,134h16v6h-16z" />
+    <path android:fillColor="#283038" android:pathData="M112,134h16v6h-16z" />
+    <path android:fillColor="#283038" android:pathData="M131,134h16v6h-16z" />
+    <path android:fillColor="#283038" android:pathData="M150,134h16v6h-16z" />
+    <!-- Bottom pill -->
+    <path
+        android:fillColor="#A8C7FA"
+        android:pathData="M74,154h52a12,12 0,0 1,12 12a12,12 0,0 1,-12 12h-52a12,12 0,0 1,-12 -12a12,12 0,0 1,12 -12z" />
+</vector>
