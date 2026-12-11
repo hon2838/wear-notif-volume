@@ -10,8 +10,8 @@ android {
         applicationId = "com.hon2838.notifvolume"
         minSdk = 30
         targetSdk = 34
-        versionCode = 2
-        versionName = "1.1"
+        versionCode = 3
+        versionName = "1.1.1"
     }
 
     val localDebugKeystore = rootProject.file("debug.keystore")
